@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FELIXIOTECH | Advanced Software Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Orbitron:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Welcome Text Background -->
+    <div class="welcome-text-container">
+        <div class="welcome-text">WELCOME TO FELIXIOTECH</div>
+    </div>
+
+    <!-- Animated Background -->
+    <div id="particles-bg" class="particles-bg"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <span class="f">F</span>
+                </div>
+                <span class="logo-text">FELIXIOTECH</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="cta-button" id="getStartedBtn"><span>Get Started</span></button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transform Your Vision into Digital Reality</h1>
+                <p>FelixioTech delivers cutting-edge software solutions for forward-thinking businesses. We blend innovation with expertise to build the future.</p>
+                <div class="hero-buttons">
+                    <button class="cta-button" id="exploreBtn"><span>Explore Solutions</span></button>
+                    <button class="outline-button" id="portfolioBtn">View Portfolio</button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <svg viewBox="0 0 800 600">
+                <path fill="none" stroke="#00c9ff" stroke-width="5" stroke-dasharray="10,10" d="M100,300 Q250,100 400,300 T700,300" />
+                <circle cx="100" cy="300" r="15" fill="#6a11cb" />
+                <circle cx="400" cy="300" r="15" fill="#2575fc" />
+                <circle cx="700" cy="300" r="15" fill="#00c9ff" />
+                <g transform="translate(200,200)">
+                    <rect x="-40" y="-40" width="80" height="80" rx="15" fill="none" stroke="#00c9ff" stroke-width="3" />
+                    <circle cx="0" cy="0" r="25" fill="none" stroke="#6a11cb" stroke-width="3" />
+                    <polygon points="-20,-20 20,-20 0,20" fill="none" stroke="#2575fc" stroke-width="3" />
+                </g>
+                <g transform="translate(600,400)">
+                    <rect x="-30" y="-30" width="60" height="60" rx="10" fill="none" stroke="#2575fc" stroke-width="3" />
+                    <line x1="-20" y1="0" x2="20" y2="0" stroke="#00c9ff" stroke-width="3" />
+                    <line x1="0" y1="-20" x2="0" y2="20" stroke="#00c9ff" stroke-width="3" />
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <!-- New Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Comprehensive Services</h2>
+                <p>Specialized solutions to drive your digital transformation</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-laptop-code service-icon"></i>
+                    <h3>Web Development</h3>
+                    <p>Custom websites and web applications built with cutting-edge technologies for optimal performance and user experience.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt service-icon"></i>
+                    <h3>Mobile Applications</h3>
+                    <p>Native and cross-platform mobile apps designed to engage users and deliver exceptional performance on all devices.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-cloud service-icon"></i>
+                    <h3>Cloud Solutions</h3>
+                    <p>Secure and scalable cloud infrastructure tailored to your business needs, ensuring reliability and cost-efficiency.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-robot service-icon"></i>
+                    <h3>AI & Automation</h3>
+                    <p>Intelligent systems that automate processes, analyze data, and deliver actionable insights for smarter decisions.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-shield-alt service-icon"></i>
+                    <h3>Cyber Security</h3>
+                    <p>Comprehensive security solutions to protect your data, infrastructure, and users from evolving threats.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-chart-line service-icon"></i>
+                    <h3>Data Analytics</h3>
+                    <p>Transform raw data into valuable insights that drive innovation, efficiency, and business growth.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Flexible Pricing Plans</h2>
+                <p>Choose the perfect solution for your business needs</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Starter</h3>
+                        <div class="pricing-price">$2,499</div>
+                        <div class="pricing-period">per project</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Custom Website Design</li>
+                        <li><i class="fas fa-check"></i> Responsive Development</li>
+                        <li><i class="fas fa-check"></i> 5 Page Website</li>
+                        <li><i class="fas fa-check"></i> Basic SEO Setup</li>
+                        <li><i class="fas fa-check"></i> 1 Month Support</li>
+                    </ul>
+                    <button class="outline-button">Get Started</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Professional</h3>
+                        <div class="pricing-price">$7,999</div>
+                        <div class="pricing-period">per project</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Custom Web Application</li>
+                        <li><i class="fas fa-check"></i> Mobile Responsive</li>
+                        <li><i class="fas fa-check"></i> Database Integration</li>
+                        <li><i class="fas fa-check"></i> Advanced SEO</li>
+                        <li><i class="fas fa-check"></i> 6 Months Support</li>
+                        <li><i class="fas fa-check"></i> User Management System</li>
+                    </ul>
+                    <button class="cta-button"><span>Get Started</span></button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Enterprise</h3>
+                        <div class="pricing-price">$19,999</div>
+                        <div class="pricing-period">per project</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Complex Web Application</li>
+                        <li><i class="fas fa-check"></i> API Integration</li>
+                        <li><i class="fas fa-check"></i> AI & Machine Learning</li>
+                        <li><i class="fas fa-check"></i> Cloud Infrastructure</li>
+                        <li><i class="fas fa-check"></i> 12 Months Support</li>
+                        <li><i class="fas fa-check"></i> Ongoing Maintenance</li>
+                    </ul>
+                    <button class="outline-button">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Enhanced with Filter) -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Portfolio</h2>
+                <p>Explore our latest projects and success stories</p>
+            </div>
+            
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="ai">AI Solutions</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Fintech Dashboard" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Fintech Dashboard</h3>
+                        <p>Advanced financial analytics platform with real-time data visualization</p>
+                        <button class="outline-button">View Details</button>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1415&q=80" alt="Education Platform" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Education Platform</h3>
+                        <p>Online learning management system with interactive courses</p>
+                        <button class="outline-button">View Details</button>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="mobile">
+                    <img src="https://images.unsplash.com/photo-1584438784894-089d6a62b8fa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Fitness App" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Fitness App</h3>
+                        <p>Mobile application for personalized workout and nutrition plans</p>
+                        <button class="outline-button">View Details</button>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ai">
+                    <img src="https://images.unsplash.com/photo-1677442135722-5f6e3b4a5d5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1632&q=80" alt="AI Assistant" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>AI Assistant</h3>
+                        <p>Intelligent virtual assistant for customer service automation</p>
+                        <button class="outline-button">View Details</button>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="mobile">
+                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Healthcare System" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Healthcare System</h3>
+                        <p>Patient management platform with telehealth capabilities</p>
+                        <button class="outline-button">View Details</button>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ai">
+                    <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="AI Analytics" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>AI Analytics Platform</h3>
+                        <p>Machine learning system for business intelligence</p>
+                        <button class="outline-button">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <p>Have a project in mind? Let's discuss how we can help you achieve your goals</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div>
+                        <h3>Contact Information</h3>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Our Headquarters</h4>
+                                <p>123 Innovation Drive, Tech Park, CA 94103</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone Number</h4>
+                                <p>+(254) 794 330 243</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email Address</h4>
+                                <p><a href="mailto:bikundofelix13@gmail.com">bikundofelix13@gmail.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-twitter"></i><span class="tooltip">Twitter</span></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i><span class="tooltip">LinkedIn</span></a>
+                            <a href="#"><i class="fab fa-github"></i><span class="tooltip">GitHub</span></a>
+                            <a href="#"><i class="fab fa-dribbble"></i><span class="tooltip">Dribbble</span></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send us a message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Enter your name" required>
+                            <div class="error-message">Please enter your name</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                            <div class="error-message">Please enter a valid email</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="What is this regarding?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" placeholder="Tell us about your project" required></textarea>
+                            <div class="error-message">Please enter your message</div>
+                        </div>
+                        <button type="submit" class="cta-button"><span>Send Message</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <span class="f">F</span>
+                        </div>
+                        <span class="logo-text">FELIXIOTECH</span>
+                    </a>
+                    <p>Transforming businesses through innovative software solutions since 2023. We build the technology that powers your vision.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#pricing"><i class="fas fa-chevron-right"></i> Pricing</a></li>
+                        <li><a href="#portfolio"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Custom Software</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Mobile Apps</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Cloud Solutions</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> UI/UX Design</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Case Studies</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Documentation</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Support</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Felixio Technologies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top button -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Chat bubble -->
+    <div class="chat-bubble">
+        <i class="fas fa-comments"></i>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
